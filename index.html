@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Simple Clothing Store</title>
+
+  <!-- Bootstrap -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header id="header" class="header fixed-top bg-dark text-white">
+    <div class="container d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo text-white fw-bold fs-4">Clothing Shop</a>
+
+      <nav class="navmenu">
+        <ul class="d-flex gap-4">
+          <li><a href="#products" class="text-white">商品</a></li>
+          <li><a href="#cart" class="text-white">購物車</a></li>
+          <li><a href="#contact" class="text-white">聯絡我們</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main" style="margin-top: 80px;">
+
+    <!-- Hero Section -->
+    <section id="hero" class="py-5 bg-light">
+      <div class="container text-center">
+        <h1 class="fw-bold mb-3">簡單賣衣服網站</h1>
+        <p class="text-secondary mb-4">選你喜歡的衣服，輕鬆加入購物車。</p>
+      </div>
+    </section>
+
+    <!-- 商品區 -->
+    <section id="products" class="py-5">
+      <div class="container">
+        <h2 class="fw-bold mb-4">商品列表</h2>
+
+        <div class="row g-4">
+
+          <!-- 商品 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/300?random=1" class="card-img-top" alt="">
+              <div class="card-body">
+                <h5 class="card-title">白色 T-Shirt</h5>
+                <p class="card-text">NT$ 399</p>
+                <button class="btn btn-dark w-100" onclick="addToCart('白色T-Shirt',399)">加入購物車</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 商品 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/300?random=2" class="card-img-top" alt="">
+              <div class="card-body">
+                <h5 class="card-title">牛仔外套</h5>
+                <p class="card-text">NT$ 1290</p>
+                <button class="btn btn-dark w-100" onclick="addToCart('牛仔外套',1290)">加入購物車</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 商品 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/300?random=3" class="card-img-top" alt="">
+              <div class="card-body">
+                <h5 class="card-title">黑色寬褲</h5>
+                <p class="card-text">NT$ 799</p>
+                <button class="btn btn-dark w-100" onclick="addToCart('黑色寬褲',799)">加入購物車</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 購物車 -->
+    <section id="cart" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="fw-bold mb-4">購物車</h2>
+
+        <ul id="cart-items" class="list-group mb-3"></ul>
+
+        <p class="fw-bold fs-5">總金額：NT$ <span id="total">0</span></p>
+      </div>
+    </section>
+
+    <!-- 聯絡資訊 -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="fw-bold mb-3">聯絡我們</h2>
+        <p>Email：service@clothing.com</p>
+        <p>電話：0900-000-000</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer bg-dark text-white py-3">
+    <div class="container text-center">
+      <p class="m-0">© 2025 Clothing Shop. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
